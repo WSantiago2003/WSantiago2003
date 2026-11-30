@@ -11,7 +11,7 @@
   </a>
 </p>
 
-Tenho 23 anos, sou do Rio de Janeiro e curso **Ciência da Computação na UFRRJ** (atualmente no 8º período). 
+Tenho 23 anos, sou do Rio de Janeiro e curso **Ciência da Computação na UFRRJ**. 
 
 Tenho foco no desenvolvimento de software, com interesse especial em **desenvolvimento backend, aplicações web e análise de dados**. Gosto de unir a base teórica da computação com a prática, construindo desde sistemas de baixo nível e motores de armazenamento até aplicações web completas integradas a bancos de dados.
 

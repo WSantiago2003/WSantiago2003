@@ -37,11 +37,13 @@ Atualmente, busco oportunidades de **estágio** em Desenvolvimento de Software, 
 
 ### 📊 Estatísticas
 
+### 📊 Estatísticas
+
 <p align="left">
   <img 
     alt="GitHub Stats" 
     height="180" 
-    src="https://github-readme-stats.vercel.app/api?username=WSantiago2003&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=WSantiago2003&show_icons=true&theme=tokyonight&locale=pt-br" 
   />
   <img 
     alt="Top Languages" 

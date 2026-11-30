@@ -37,8 +37,6 @@ Atualmente, busco oportunidades de **estágio** em Desenvolvimento de Software, 
 
 ### 📊 Estatísticas
 
-### 📊 Estatísticas
-
 <p align="left">
   <img 
     alt="GitHub Stats" 
